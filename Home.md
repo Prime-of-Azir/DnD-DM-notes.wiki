@@ -26,7 +26,8 @@ Restocked in lighted areas. Reroll every haunted room when party enters. After 2
 - Pack hunters with cruel animal cunning. Work together to trick or trap the living.
 
 ## Map
-![[PotHP_tower_map.png]]
+![PotHP_tower_map](https://user-images.githubusercontent.com/47341416/172020500-77845424-922b-41e6-92de-eebd2c9849ca.png)
+
 
 - Plastered, grey stone walls
 - 30' diameter
